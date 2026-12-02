@@ -1,5 +1,5 @@
 ---
-title: "Friends Don't Let Friends if prod"
+title: "Friends Don't Let Friends `if prod`"
 description: "Make production behaviour the default and configure deliberate differences between environments, so testing it doesn't depend on being in production."
 author: Aiden Vaines
 featured: true
