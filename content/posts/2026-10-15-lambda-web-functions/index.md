@@ -10,6 +10,8 @@ categories:
   - Serverless
   - Next.js
 date: 2026-10-15T00:00:00.000Z
+aliases:
+  - /posts/2029-10-15-lambda-web-functions/ #oops
 code_url: "https://github.com/avaines/blog_aws_lambda_web_functions"
 references:
   - https://aws.amazon.com/blogs/aws/announcing-aws-lambda-web-functions-for-fast-consistent-web-app-performance-anywhere/
