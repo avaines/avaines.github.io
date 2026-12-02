@@ -3,7 +3,7 @@ draft: false
 title: 'Prompt Driven Development; BDD but shift-left-y-er'
 author: Aiden Vaines
 image: featured.png
-featured: true
+featured: false
 categories:
   - Thought Leadership
   - AI
