@@ -10,6 +10,8 @@ categories:
   - Retrospective
   - Tinfoil Hat
 date: 2026-09-22T00:00:00.000Z
+aliases:
+  - /posts/2029-09-12-make-the-internet-fun-again/ #oops
 references:
   - https://medium.com/@gc/su-is-moving-to-mix-c2c3bff037a5
   - https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2024/dnr-executive-summary
